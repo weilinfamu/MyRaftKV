@@ -1,0 +1,17 @@
+
+!bin/test.conf
+.idea
+.cache/*
+bin
+cmake-build-debug
+cmake-build-release
+lib
+build
+.vscode
+
+*.out
+*.a
+/cmake-build-debug-wsl/
+
+src/raftRpcPro
+.DS_Store
